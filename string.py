@@ -14,3 +14,4 @@ def find_sum_of_even_frenquency (string):
 input_string=input()
 result=find_sum_of_even_frequency(string)
 print(result)
+print(result)
